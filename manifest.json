@@ -1,1 +1,15 @@
-
+{
+  "name": "P'tit Coup d'Main",
+  "short_name": "P'tit Coup d'Main",
+  "description": "Courses, commissions et coups de main à Renens et dans l'Ouest lausannois",
+  "lang": "fr-CH",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f1f5f4",
+  "theme_color": "#0f766e",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -11,18 +11,44 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="P'tit Coup d'Main">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="description" content="P'tit Coup d'Main : courses, commissions, pharmacie, promenade de chien et transport de meubles à Renens et dans l'Ouest lausannois. Dès 25 CHF. Commande par WhatsApp, lundi à samedi 8h-19h.">
-<meta name="keywords" content="courses à domicile Renens, commissions Ouest lausannois, livraison courses Lausanne, promenade chien Renens, transport meuble Renens">
+<meta name="description" content="Courses à domicile, commissions, pharmacie, promenade de chien, garde de chat et aide aux seniors à Renens et dans l'Ouest lausannois. Dès 25 CHF, prix affiché en ligne, commande par WhatsApp, lundi à samedi 8h-19h.">
 <meta name="author" content="P'tit Coup d'Main">
 <link rel="canonical" href="https://www.ptitcoupdmain.ch/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="P'tit Coup d'Main">
 <meta property="og:url" content="https://www.ptitcoupdmain.ch/">
-<meta property="og:title" content="P'tit Coup d'Main - Vos courses et commissions à Renens">
-<meta property="og:description" content="Un coup de main pour vos courses et commissions ! Renens et Ouest lausannois, dès 25 CHF.">
-<meta property="og:image" content="https://www.ptitcoupdmain.ch/icon-512.png">
+<meta property="og:title" content="P'tit Coup d'Main - Courses et commissions à Renens dès 25 CHF">
+<meta property="og:description" content="Courses, pharmacie, commissions, promenade de chien et aide aux seniors à Renens et dans l'Ouest lausannois. Prix affiché en ligne, commande par WhatsApp.">
+<meta property="og:image" content="https://www.ptitcoupdmain.ch/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="fr_CH">
- 
-<title>P’tit Coup d’Main - Courses et commissions Renens</title>
+<meta name="twitter:card" content="summary_large_image">
+<title>Courses à domicile Renens dès 25 CHF | P'tit Coup d'Main</title>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://www.ptitcoupdmain.ch/#business","name":"P'tit Coup d'Main",
+"description":"Courses à domicile, commissions, pharmacie, promenade de chien, garde de chat et aide aux seniors à Renens et dans l'Ouest lausannois.",
+"url":"https://www.ptitcoupdmain.ch/","telephone":"+41763425974","email":"vrmyriam@yahoo.fr",
+"image":"https://www.ptitcoupdmain.ch/og-image.png","logo":"https://www.ptitcoupdmain.ch/icon-512.png",
+"priceRange":"CHF 15 - 149","currenciesAccepted":"CHF","paymentAccepted":"TWINT",
+"address":{"@type":"PostalAddress","addressLocality":"Renens","postalCode":"1020","addressRegion":"VD","addressCountry":"CH"},
+"areaServed":["Renens","Prilly","Crissier","Ecublens","Chavannes-près-Renens","Bussigny","Lausanne","Jouxtens-Mézery","Romanel-sur-Lausanne","Le Mont-sur-Lausanne","Cheseaux-sur-Lausanne","Saint-Sulpice","Pully","Epalinges","Morges"],
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"08:00","closes":"19:00"}],
+"hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[
+{"@type":"Offer","price":"25","priceCurrency":"CHF","itemOffered":{"@type":"Service","name":"Courses à domicile"}},
+{"@type":"Offer","price":"20","priceCurrency":"CHF","itemOffered":{"@type":"Service","name":"Livraison de pharmacie"}},
+{"@type":"Offer","price":"25","priceCurrency":"CHF","itemOffered":{"@type":"Service","name":"Promenade de chien"}},
+{"@type":"Offer","price":"15","priceCurrency":"CHF","itemOffered":{"@type":"Service","name":"Garde de chat à domicile"}},
+{"@type":"Offer","price":"69","priceCurrency":"CHF","itemOffered":{"@type":"Service","name":"Transport de petit meuble"}},
+{"@type":"Offer","price":"99","priceCurrency":"CHF","itemOffered":{"@type":"Service","name":"Abonnement Semaine sereine pour seniors"}}]}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Comment je paie ?","acceptedAnswer":{"@type":"Answer","text":"Le prix des achats est payé d'avance par TWINT selon le ticket de caisse, plus le prix du service affiché en ligne. Nous n'avançons jamais d'argent."}},
+{"@type":"Question","name":"Dans quelles communes intervenez-vous ?","acceptedAnswer":{"@type":"Answer","text":"Renens, Prilly, Crissier, Ecublens, Chavannes, Bussigny et Lausanne Ouest/Centre sans frais de déplacement. Lausanne Est, Pully, Epalinges, Morges et environs avec un supplément selon les kilomètres."}},
+{"@type":"Question","name":"Je peux commander pour un parent âgé ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Cochez « Je commande pour un proche » : vous commandez et payez, nous livrons chez votre parent."}},
+{"@type":"Question","name":"Quels sont vos horaires ?","acceptedAnswer":{"@type":"Answer","text":"Du lundi au samedi de 8h à 19h. En urgence, nous pouvons intervenir dans les 2 heures."}}]}
+</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Arial,Helvetica,sans-serif;background:#f1f5f4;color:#1f2937;font-size:18px}
@@ -59,10 +85,17 @@ textarea{min-height:110px}
 .order{border-left:6px solid #f59e0b}
 .muted{color:#64748b;font-size:15px}
 footer{text-align:center;padding:24px;color:#64748b;font-size:14px}
+footer a{color:#0f766e}
+.svc{position:relative}.badge{position:absolute;top:-9px;right:-6px;background:#f59e0b;color:#000;font-size:12px;font-weight:bold;padding:3px 8px;border-radius:10px}
+.steps{padding-left:22px;line-height:1.6}.steps li{margin:4px 0}
+.links{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px}.links a{color:#0f766e}
+details{border-top:1px solid #e2e8f0;padding:10px 0}details summary{font-weight:bold;cursor:pointer}details p{margin-top:6px}
+.contact a{display:block;padding:12px;margin:8px 0;border-radius:10px;text-align:center;text-decoration:none;color:#fff}
+@media(max-width:420px){.links{grid-template-columns:1fr}header h1{font-size:32px}}
 </style>
 </head>
 <body>
-<header><h1 id="nom"></h1><p id="slogan"></p></header>
+<header><h1 id="nom">P’tit Coup d’Main</h1><p id="slogan">Courses, commissions et coups de main à Renens et dans l'Ouest lausannois, dès 25 CHF</p></header>
 <nav>
  <button class="on" onclick="tab('cmd',this)">🛒 Commander</button>
  <button onclick="tab('hist',this)">📋 Mes commandes</button>
@@ -71,7 +104,7 @@ footer{text-align:center;padding:24px;color:#64748b;font-size:14px}
 
 <main>
 <section id="cmd">
- <h2>1. Que pouvons-nous faire pour vous ?</h2>
+ <h2 id="commander">1. Que pouvons-nous faire pour vous ?</h2>
  <div class="grid" id="services"></div>
 
  <div id="form" class="hide">
@@ -197,6 +230,54 @@ footer{text-align:center;padding:24px;color:#64748b;font-size:14px}
   <label class="chk card"><input type="checkbox" id="cg"> J'accepte les conditions (onglet Infos)</label>
   <button class="btn wa" onclick="envoyer()">📲 Envoyer ma commande par WhatsApp</button>
  </div>
+
+ <div class="card">
+  <h2 style="margin-top:0">Comment ça marche ?</h2>
+  <ol class="steps">
+   <li>Vous choisissez un service ci-dessus : <b>le prix s'affiche tout de suite</b>.</li>
+   <li>Votre commande nous arrive par WhatsApp, nous vous confirmons le créneau.</li>
+   <li>Vous payez les achats d'avance par TWINT, nous nous occupons du reste et vous remettons le ticket de caisse.</li>
+  </ol>
+ </div>
+
+ <div class="card">
+  <h2 style="margin-top:0">Pourquoi nous faire confiance ?</h2>
+  <ul class="steps">
+   <li>🧾 Le ticket de caisse vous est toujours remis : vous payez le prix exact.</li>
+   <li>🔑 Clés et animaux : rencontre gratuite avant le premier service, reçu de clés signé.</li>
+   <li>📸 Une photo par WhatsApp à chaque visite pendant vos vacances.</li>
+   <li>👵 Vous pouvez commander pour un parent âgé, nous livrons chez lui.</li>
+   <li>📍 Une entreprise locale de Renens, du lundi au samedi de 8h à 19h.</li>
+  </ul>
+ </div>
+
+ <div class="card">
+  <h2 style="margin-top:0">Nos services en détail</h2>
+  <ul class="links">
+   <li><a href="courses-a-domicile-renens.html">🛒 Courses à domicile</a></li>
+   <li><a href="aide-seniors-ouest-lausannois.html">👵 Aide aux seniors</a></li>
+   <li><a href="livraison-pharmacie-renens.html">💊 Livraison pharmacie</a></li>
+   <li><a href="promenade-chien-renens.html">🐕 Promenade de chien</a></li>
+   <li><a href="garde-chat-vacances-renens.html">🐈 Chat et vacances</a></li>
+   <li><a href="transport-petit-meuble-renens.html">🪑 Petit meuble</a></li>
+   <li><a href="recyclage-dechetterie-renens.html">♻️ Recyclage</a></li>
+   <li><a href="commissions-renens.html">📦 Commissions et fleurs</a></li>
+  </ul>
+ </div>
+
+ <div class="card">
+  <h2 style="margin-top:0">Où intervenons-nous ?</h2>
+  <p>Sans frais de déplacement : <a href="courses-a-domicile-renens.html">Renens</a>, <a href="courses-a-domicile-prilly.html">Prilly</a>, <a href="courses-a-domicile-crissier.html">Crissier</a>, <a href="courses-a-domicile-ecublens.html">Ecublens</a>, <a href="courses-a-domicile-chavannes-pres-renens.html">Chavannes-près-Renens</a>, <a href="courses-a-domicile-bussigny.html">Bussigny</a>, <a href="courses-a-domicile-lausanne.html">Lausanne Ouest et Centre</a>.</p>
+  <p class="muted" style="margin-top:6px">Avec un petit supplément : Lausanne Est, Jouxtens-Mézery, Romanel, Le Mont, Cheseaux, St-Sulpice, Mex, Pully, Epalinges, Morges.</p>
+ </div>
+
+ <div class="card">
+  <h2 style="margin-top:0">Questions fréquentes</h2>
+  <details><summary>Comment je paie ?</summary><p>Le prix des achats est payé d'avance par TWINT selon le ticket de caisse, plus le prix du service affiché en ligne. Nous n'avançons jamais d'argent.</p></details>
+  <details><summary>Je peux commander pour un parent âgé ?</summary><p>Oui. Cochez « Je commande pour un proche » : vous commandez et payez, nous livrons chez votre parent.</p></details>
+  <details><summary>Quels sont vos horaires ?</summary><p>Du lundi au samedi de 8h à 19h. En urgence, nous pouvons intervenir dans les 2 heures.</p></details>
+  <details><summary>Et si je dois annuler ?</summary><p>L'annulation est gratuite jusqu'à 2 heures avant le créneau.</p></details>
+ </div>
 </section>
 
 <section id="hist" class="hide"><h2>Mes commandes</h2><div id="liste_cmd"></div></section>
@@ -216,11 +297,23 @@ footer{text-align:center;padding:24px;color:#64748b;font-size:14px}
   <li>Abonnements : payables d'avance, résiliables à la fin de chaque mois.</li>
   <li>Annulation gratuite jusqu'à 2 h avant le créneau.</li>
   <li>Attente au-delà de 10 min : 8 CHF par tranche de 15 min.</li>
-  <li>Vos données restent sur votre téléphone et ne servent qu'à votre commande.</li>
+  <li>Vos données ne servent qu'à votre commande (voir <a href="confidentialite.html">protection des données</a>).</li>
  </ul></div>
 </section>
+
+<div class="card contact" id="ptc-contact">
+ <h2 style="margin-top:0">📞 Contact</h2>
+ <a href="tel:+41763425974" style="background:#2e86de">📞 Appeler le 076 342 59 74</a>
+ <a href="https://wa.me/41763425974?text=Bonjour%2C%20j'aimerais%20un%20p'tit%20coup%20d'main" target="_blank" rel="noopener" style="background:#25d366">💬 WhatsApp</a>
+ <a href="mailto:vrmyriam@yahoo.fr" style="background:#555">✉️ vrmyriam@yahoo.fr</a>
+ <p class="muted">Lundi à samedi, 8h-19h · Renens et Ouest lausannois · Paiement TWINT</p>
+</div>
 </main>
-<footer id="foot"></footer>
+<footer id="foot">
+ <p><b>P’tit Coup d’Main</b> · Renens VD · Lu-Sa 8h-19h · 076 342 59 74</p>
+ <p style="margin-top:8px"><a href="courses-a-domicile-renens.html">Courses à domicile</a> · <a href="aide-seniors-ouest-lausannois.html">Aide aux seniors</a> · <a href="promenade-chien-renens.html">Promenade de chien</a> · <a href="garde-chat-vacances-renens.html">Garde de chat</a></p>
+ <p style="margin-top:8px"><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Protection des données</a></p>
+</footer>
 
 <script>
 /* ===== CONFIGURATION : modifiez ici ===== */
@@ -250,7 +343,7 @@ const SERVICES = [
   {id:"fete",    ic:"🎉", nom:"Courses de fête",   prix:45, txt:"boissons, gâteau, jusqu'à 3 magasins"},
   {cat:"⭐ Abonnements"},
   {id:"abo",     ic:"👵", nom:"Abonnement senior", prix:89, unit:"/mois", txt:"4 courses par mois"},
-  {id:"sereine", ic:"🌼", nom:"Semaine sereine",   prix:99, unit:"/mois", txt:"4 courses + 4 petites commissions par mois"},
+  {id:"sereine", ic:"🌼", nom:"Semaine sereine",   prix:99, unit:"/mois", txt:"4 courses + 4 petites commissions par mois", badge:"Conseillé"},
   {id:"hopital", ic:"🏥", nom:"Retour d'hôpital",  prix:149, unit:" (2 sem.)", txt:"4 courses + pharmacie + 2 passages"}
 ];
 const SVC = SERVICES.filter(s=>s.id);
@@ -268,26 +361,24 @@ const COMMUNES = {"Renens":0,"Prilly":0,"Crissier":0,"Chavannes-près-Renens":0,
  "Bussigny":0,"Lausanne (Ouest/Centre)":0,"Lausanne (Est)":6,"Jouxtens-Mézery":2,"Romanel":4,
  "Le Mont-sur-Lausanne":6,"Cheseaux":6,"St-Sulpice":4,"Mex / Villars-Ste-Croix":4,
  "Pully":10,"Epalinges":10,"Morges":14,"Autre (sur devis)":null};
-const SUP = {km:1, urgence:10, soirDim:10, etage:5, montage:25, magasinSup:8};
+const SUP = {km:1.5, urgence:15, soirDim:10, etage:5, montage:25, magasinSup:8};
 /* ======================================= */
 
 let svc=null, total=0;
 const $=id=>document.getElementById(id);
-$("nom").textContent=CONFIG.nom; $("slogan").textContent=CONFIG.slogan;
-document.title=CONFIG.nom+" - "+CONFIG.ville;
-$("foot").innerHTML=`${CONFIG.nom} · ${CONFIG.ville} · ${CONFIG.horaires}<br>Paiement TWINT`;
+$("nom").textContent=CONFIG.nom;
 const lim=CONFIG.limites; $("limTxt").textContent=`${lim.L} × ${lim.W} × ${lim.H} cm et ${lim.KG} kg`;
 
 const prixTxt=s=>s.unit?s.prix+" CHF"+s.unit:"dès "+s.prix+" CHF";
 $("services").innerHTML=SERVICES.map(s=>s.cat?`<div class="cat">${s.cat}</div>`:`<div class="svc" id="s_${s.id}" onclick="choisir('${s.id}')">
- <div class="ic">${s.ic}</div><b>${s.nom}</b><small>${prixTxt(s)}</small></div>`).join("");
+ ${s.badge?`<span class="badge">⭐ ${s.badge}</span>`:""}<div class="ic">${s.ic}</div><b>${s.nom}</b><small>${prixTxt(s)}</small></div>`).join("");
 const chips=(id,arr)=>$(id).innerHTML=arr.map(m=>`<label><input type="checkbox" value="${m}">${m}</label>`).join("");
 chips("recyclChips",RECYCL);
 $("magasins").innerHTML=MAGASINS.map(m=>`<label><input type="checkbox" value="${m}" onchange="calc()">${m}</label>`).join("");
 $("commune").innerHTML=Object.keys(COMMUNES).map(c=>`<option>${c}</option>`).join("");
 $("tarifs").innerHTML="<table style='width:100%'>"+SERVICES.map(s=>s.cat?`<tr><td colspan=2 style="padding-top:10px;color:#0f766e"><b>${s.cat}</b></td></tr>`:`<tr><td>${s.ic} ${s.nom} <span class='muted'>(${s.txt})</span></td><td align=right style="white-space:nowrap"><b>${s.prix} CHF${s.unit||""}</b></td></tr>`).join("")+
  `<tr><td colspan=2><hr style="margin:8px 0"></td></tr>
- <tr><td>Hors zone</td><td align=right>${SUP.km} CHF/km</td></tr><tr><td>Urgence (2 h)</td><td align=right>${SUP.urgence} CHF</td></tr>
+ <tr><td>Hors zone</td><td align=right>${SUP.km.toFixed(2)} CHF/km</td></tr><tr><td>Urgence (2 h)</td><td align=right>${SUP.urgence} CHF</td></tr>
  <tr><td>Soir / dimanche</td><td align=right>${SUP.soirDim} CHF</td></tr><tr><td>Étage sans ascenseur</td><td align=right>${SUP.etage} CHF</td></tr>
  <tr><td>Montage (30 min)</td><td align=right>${SUP.montage} CHF</td></tr><tr><td>Magasin en plus (au-delà de 3)</td><td align=right>${SUP.magasinSup} CHF</td></tr></table>`;
 $("date").valueAsDate=new Date();
@@ -324,7 +415,7 @@ function calc(){
  lignes.push([s.ic+" "+s.nom+(qte>1?` (${qte} × ${s.prix} CHF)`:""),s.prix*qte]);
  if(["multi","abo","fete"].includes(svc)&&mags.length>3)lignes.push([`${mags.length-3} magasin(s) en plus`,(mags.length-3)*SUP.magasinSup]);
  const km=COMMUNES[$("commune").value];
- if(km>0)lignes.push([`Hors zone (${km} km)`,km*SUP.km]);
+ if(km>0)lignes.push([`Hors zone (${km} km)`,Math.round(km*SUP.km)]);
  if($("urgent").checked)lignes.push(["Urgence",SUP.urgence]);
  const d=new Date($("date").value);
  if($("creneau").selectedIndex===2||d.getDay()===0)lignes.push(["Soir / dimanche",SUP.soirDim]);
@@ -381,16 +472,6 @@ function histo(){const h=JSON.parse(localStorage.getItem("ptitcoupdmain")||"[]")
 function renvoyer(i){const o=JSON.parse(localStorage.getItem("ptitcoupdmain"))[i];window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(o.t)}`,"_blank");}
 </script>
 
-<div id="ptc-contact" style="margin:16px;padding:16px;border-radius:14px;background:#fff4e6;border:2px solid #f39c12;font-family:sans-serif;font-size:18px">
- <h3 style="margin-top:0">📞 Contact</h3>
- <p><a href="tel:+41763425974" style="display:block;padding:12px;margin:6px 0;background:#2e86de;color:#fff;border-radius:10px;text-align:center;text-decoration:none">📞 Appeler le 076 342 59 74</a></p>
- <p><a href="https://wa.me/41763425974" style="display:block;padding:12px;margin:6px 0;background:#25d366;color:#fff;border-radius:10px;text-align:center;text-decoration:none">💬 WhatsApp</a></p>
- <p><a href="mailto:vrmyriam@yahoo.fr" style="display:block;padding:12px;margin:6px 0;background:#555;color:#fff;border-radius:10px;text-align:center;text-decoration:none">✉️ vrmyriam@yahoo.fr</a></p>
- <p style="font-size:15px;margin-bottom:0">Lundi à samedi, 8h-19h · Renens et Ouest lausannois</p>
-</div>
-<footer style="text-align:center;font-family:sans-serif;font-size:14px;color:#666;padding:14px 8px 30px">P'tit Coup d'Main · 076 342 59 74 · vrmyriam@yahoo.fr</footer>
-
-
 <div id="ptc-install" style="display:none;position:fixed;left:10px;right:10px;bottom:10px;z-index:999;background:#0f766e;color:#fff;border-radius:16px;padding:14px;box-shadow:0 4px 16px #0005;font-family:Arial,sans-serif;font-size:17px">
  <div style="display:flex;align-items:center;gap:12px">
   <img src="icon-512.png" alt="" style="width:52px;height:52px;border-radius:12px;background:#fff">
@@ -404,8 +485,13 @@ function renvoyer(i){const o=JSON.parse(localStorage.getItem("ptitcoupdmain"))[i
  var std = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone;
  var box = document.getElementById('ptc-install'), btn = document.getElementById('ptc-install-btn'), txt = document.getElementById('ptc-install-txt');
  var dp = null;
- window.ptcHide = function(){ box.style.display='none'; try{sessionStorage.setItem('ptcHide','1')}catch(e){} };
- var hidden = false; try{hidden = sessionStorage.getItem('ptcHide')==='1'}catch(e){}
+ // Bandeau d'installation : seulement à partir de la 2e visite, puis au plus une fois tous les 14 jours
+ window.ptcHide = function(){ box.style.display='none'; try{localStorage.setItem('ptcHideAt',Date.now())}catch(e){} };
+ var hidden = false;
+ try{
+   var visites = (+localStorage.getItem('ptcVisites')||0) + 1; localStorage.setItem('ptcVisites', visites);
+   hidden = visites < 2 || Date.now() - (+localStorage.getItem('ptcHideAt')||0) < 14*864e5;
+ }catch(e){ hidden = true; }
  if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js').catch(function(){}); }
  if (std || hidden) return;
  window.addEventListener('beforeinstallprompt', function(e){
