@@ -1,6 +1,6 @@
 // P'tit Coup d'Main - service worker
 // Réseau d'abord (toujours la dernière version), copie de secours si pas de connexion.
-const CACHE = "ptc-v2";
+const CACHE = "ptc-v3";
 const BASE = ["/", "/index.html", "/icon-512.png", "/manifest.json"];
 
 self.addEventListener("install", e => {

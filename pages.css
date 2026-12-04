@@ -6,7 +6,7 @@ a{color:#0f766e}
 .logo{display:flex;align-items:center;gap:10px;font-size:20px}.logo img{border-radius:8px}
 .tel{font-size:16px;white-space:nowrap}
 main{max-width:720px;margin:auto;padding:16px}
-.crumbs{font-size:14px;color:#64748b;margin-bottom:10px}
+.crumbs{font-size:14px;color:#475569;margin-bottom:10px}
 h1{color:#0f766e;font-size:30px;line-height:1.2;margin:6px 0 10px}
 h2{color:#0f766e;font-size:22px;margin-bottom:8px}
 .lead{font-size:19px}
@@ -14,11 +14,14 @@ h2{color:#0f766e;font-size:22px;margin-bottom:8px}
 .box p+p,.box ol,.box ul{margin-top:8px}.box ol,.trust ul{padding-left:22px}
 .trust ul{list-style:none;padding-left:0}.trust li{margin:4px 0}
 .prix{width:100%;border-collapse:collapse}.prix td{padding:8px 0;border-bottom:1px solid #e2e8f0}.prix td:last-child{text-align:right;font-weight:bold;white-space:nowrap;padding-left:10px}
-.muted{color:#64748b;font-size:15px;margin-top:8px}
+.inclus{padding-left:24px}.inclus li{margin:6px 0}
+h3{font-size:18px;margin-top:14px}
+:focus-visible{outline:3px solid #1d4ed8;outline-offset:2px}
+.muted{color:#475569;font-size:15px;margin-top:8px}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
 .btn{flex:1 1 220px;display:block;padding:16px;border-radius:14px;text-align:center;text-decoration:none;font-weight:bold;font-size:18px}
-.btn.wa{background:#22c55e;color:#fff}.btn.go{background:#f59e0b;color:#000}.btn.call{background:#2e86de;color:#fff}
+.btn.wa{background:#15803d;color:#fff}.btn.go{background:#f59e0b;color:#000}.btn.call{background:#1d4ed8;color:#fff}
 .links{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px}
 details{border-top:1px solid #e2e8f0;padding:10px 0}summary{font-weight:bold;cursor:pointer}details p{margin-top:6px}
-.foot{text-align:center;padding:24px 16px 40px;color:#64748b;font-size:14px}.foot p+p{margin-top:8px}
+.foot{text-align:center;padding:24px 16px 40px;color:#475569;font-size:14px}.foot p+p{margin-top:8px}
 @media(max-width:480px){h1{font-size:25px}.links{grid-template-columns:1fr}.logo{font-size:17px}.tel{font-size:14px}}
